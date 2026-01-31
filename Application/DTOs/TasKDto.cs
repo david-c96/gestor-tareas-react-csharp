@@ -1,0 +1,10 @@
+namespace TaskManagement.Application.DTOs;
+
+public class TaskDto
+{
+    public int Id { get; set; }
+    public string Title { get; set; } = null!;
+    public string? Description { get; set; }
+    public DateTime? DueDate { get; set; }
+    public string State { get; set; } = null!;
+}
