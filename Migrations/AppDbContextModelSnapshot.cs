@@ -60,12 +60,16 @@ namespace TaskManagement.Api.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Description")
+                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<DateTime?>("DueDate")
+                    b.Property<DateTime>("DueDate")
                         .HasColumnType("datetime2");
 
                     b.Property<int>("StateId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("StateId1")
                         .HasColumnType("int");
 
                     b.Property<string>("Title")
@@ -79,16 +83,22 @@ namespace TaskManagement.Api.Migrations
 
                     b.HasIndex("StateId");
 
+                    b.HasIndex("StateId1");
+
                     b.ToTable("Tasks");
                 });
 
             modelBuilder.Entity("TaskManagement.Domain.Entities.TaskItem", b =>
                 {
                     b.HasOne("TaskManagement.Domain.Entities.State", "State")
-                        .WithMany("Tasks")
+                        .WithMany()
                         .HasForeignKey("StateId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
+
+                    b.HasOne("TaskManagement.Domain.Entities.State", null)
+                        .WithMany("Tasks")
+                        .HasForeignKey("StateId1");
 
                     b.Navigation("State");
                 });

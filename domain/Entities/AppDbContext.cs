@@ -17,6 +17,12 @@ public class AppDbContext : DbContext
             .HasIndex(s => s.Name)
             .IsUnique();
 
+        modelBuilder.Entity<TaskItem>()
+            .HasOne(t => t.State)
+            .WithMany()
+            .HasForeignKey(t => t.StateId)
+            .OnDelete(DeleteBehavior.Restrict);
+
         base.OnModelCreating(modelBuilder);
     }
 }

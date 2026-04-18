@@ -158,3 +158,6 @@ C:\Users\david\TaskManagement.Api\obj\Debug\net10.0\refint\TaskManagement.Api.dl
 C:\Users\david\TaskManagement.Api\obj\Debug\net10.0\TaskManagement.Api.pdb
 C:\Users\david\TaskManagement.Api\obj\Debug\net10.0\TaskManagement.Api.genruntimeconfig.cache
 C:\Users\david\TaskManagement.Api\obj\Debug\net10.0\ref\TaskManagement.Api.dll
+C:\Users\david\TaskManagement.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\david\TaskManagement.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\david\TaskManagement.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll

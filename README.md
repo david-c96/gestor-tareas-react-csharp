@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📝 Task Management App
 
 Aplicación **full‑stack** para la gestión de tareas, desarrollada como prueba técnica, que implementa un **CRUD completo** con autenticación JWT, frontend en **React** y backend en **ASP.NET Core**.
@@ -151,3 +152,6 @@ Desarrollador Full‑Stack
 ---
 
 ✅ Proyecto desarrollado como **prueba técnica**, demostrando integración frontend‑backend, seguridad y buenas prácticas de desarrollo.
+=======
+# gestor-tareas-react-csharp
+>>>>>>> 6cff13b1da613cd8b5255b8e2c4f8a26b69fe46f
